@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEPI do Emanuel - Portal Escolar</title>
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1 id="header-title">CEPI DOM EMANUEL</h1>
+            <p id="header-subtitle">Portal do Aluno 2026</p>
+        </header>
+
+        <main>
+            <!-- PÁGINA INICIAL -->
+            <div id="page-home" class="page active">
+                <!-- Recados -->
+                <div class="section-card">
+                    <h2><i class="fas fa-bullhorn"></i> Mural de Recados</h2>
+                    <div class="recado urgente">
+                        <strong>Reunião de Pais</strong>
+                        <div style="font-size: 13px;">Próxima quarta-feira às 19h.</div>
+                    </div>
+                    <div class="recado">
+                        <strong>Feira de Ciências</strong>
+                        <div style="font-size: 13px;">Inscrições abertas até dia 15/05.</div>
+                    </div>
+                </div>
+
+                <!-- Seleção de Turmas -->
+                <div class="section-card">
+                    <h2><i class="fas fa-users"></i> Horários por Turma</h2>
+                    <div class="turmas-grid">
+                        <button class="btn-turma" onclick="abrirHorario('6º Ano A')">6º Ano A</button>
+                        <button class="btn-turma" onclick="abrirHorario('6º Ano B')">6º Ano B</button>
+                        <button class="btn-turma" onclick="abrirHorario('7º Ano A')">7º Ano A</button>
+                        <button class="btn-turma" onclick="abrirHorario('8º Ano A')">8º Ano A</button>
+                        <button class="btn-turma" onclick="abrirHorario('9º Ano A')">9º Ano A</button>
+                        <button class="btn-turma" onclick="abrirHorario('9º Ano B')">9º Ano B</button>
+                    </div>
+                </div>
+
+                <!-- Gestão e Currículos -->
+                <div class="section-card">
+                    <h2><i class="fas fa-user-tie"></i> Nossa Equipa</h2>
+                    <div class="perfil">
+                        <strong>Profa. Dra. Helena Mendes</strong>
+                        <span>Diretora Geral</span>
+                        <p>Doutorada em Gestão Educacional pela USP. 20 anos de experiência no ensino público.</p>
+                    </div>
+                    <div class="perfil">
+                        <strong>Prof. Marcos Oliveira</strong>
+                        <span>Coord. Matemática</span>
+                        <p>Mestre em Matemática Pura. Especialista em tecnologias educacionais.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PÁGINA DE HORÁRIO -->
+            <div id="page-horario" class="page">
+                <button class="btn-back" onclick="irPara('home')"><i class="fas fa-arrow-left"></i> Voltar</button>
+                
+                <div class="section-card">
+                    <h2 id="titulo-turma">Turma</h2>
+                    
+                    <div class="dias-nav">
+                        <button class="btn-dia active" onclick="mudarDia(1, this)">SEG</button>
+                        <button class="btn-dia" onclick="mudarDia(2, this)">TER</button>
+                        <button class="btn-dia" onclick="mudarDia(3, this)">QUA</button>
+                        <button class="btn-dia" onclick="mudarDia(4, this)">QUI</button>
+                        <button class="btn-dia" onclick="mudarDia(5, this)">SEX</button>
+                    </div>
+
+                    <div id="lista-aulas">
+                        <!-- Aulas carregadas via JS -->
+                    </div>
+                </div>
+            </div>
+
+            <footer>
+                CEPI do Emanuel &copy; 2026 <br> Desenvolvido para a comunidade escolar.
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
