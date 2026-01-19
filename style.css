@@ -278,3 +278,94 @@ footer {
     border-top: 1px solid #e2e8f0;
     width: 100%;
 }
+/* ====== ALUNO DESTAQUE ====== */
+.aluno-destaque {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+.foto-aluno {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar-placeholder {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #fbbf24, #f59e0b);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    color: white;
+}
+
+.info-aluno {
+    flex: 1;
+}
+
+.info-aluno h3 {
+    margin: 0 0 5px 0;
+    color: var(--primary);
+    font-size: 20px;
+}
+
+.turma-aluno {
+    margin: 0 0 8px 0;
+    color: #3b82f6;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.disciplina-destaque {
+    margin: 0 0 10px 0;
+    color: #059669;
+    font-size: 15px;
+}
+
+.motivacao {
+    margin: 10px 0;
+    padding: 10px;
+    background: #fffbeb;
+    border-left: 4px solid #f59e0b;
+    border-radius: 5px;
+    font-style: italic;
+    color: #92400e;
+}
+
+.premiacao {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.premio-tag {
+    background: #fef3c7;
+    color: #92400e;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Para telas pequenas */
+@media (max-width: 600px) {
+    .aluno-destaque {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .premiacao {
+        justify-content: center;
+    }
+}
