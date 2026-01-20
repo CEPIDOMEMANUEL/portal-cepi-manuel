@@ -369,3 +369,95 @@ footer {
         justify-content: center;
     }
 }
+/* ====== SLOGAN NAS LATERAIS - COR ORIGINAL ====== */
+
+/* Remove qualquer estilo anterior */
+body::before,
+body::after {
+    display: none !important;
+}
+
+/* Slogan nas duas laterais - COR ORIGINAL */
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    
+    /* Slogan repetido verticalmente nas bordas */
+    background-image: 
+        url('slogan.jpg'),  /* Esquerda */
+        url('slogan.jpg');  /* Direita */
+    
+    background-position: 
+        left 40px top,      /* 40px da borda esquerda */
+        right 40px top;     /* 40px da borda direita */
+    
+    background-size: 80px auto;     /* Largura 80px, altura automática */
+    background-repeat: repeat-y;    /* Repete apenas verticalmente */
+    background-attachment: fixed;   /* Fixo ao rolar */
+    background-color: #f8fafc;      /* Cor de fundo suave */
+    
+    /* COR ORIGINAL - sem filtros de cor */
+    filter: none !important;
+    opacity: 1 !important;
+}
+
+/* Container central branco sólido */
+.app-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #ffffff; /* BRANCO SÓLIDO */
+    min-height: 100vh;
+    padding: 0 30px;
+    box-shadow: 
+        0 0 50px rgba(0, 0, 0, 0.05),
+        inset 0 0 0 1px rgba(0, 0, 0, 0.03);
+    position: relative;
+    z-index: 1;
+}
+
+/* Ajusta o header para ficar dentro do container */
+header {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: calc(100% - 60px); /* 30px padding de cada lado */
+}
+
+/* Para telas médias (tablets) */
+@media (max-width: 1024px) {
+    body {
+        background-position: 
+            left 25px top,
+            right 25px top;
+        background-size: 65px auto;
+    }
+    
+    .app-container {
+        padding: 0 25px;
+    }
+    
+    header {
+        width: calc(100% - 50px);
+    }
+}
+
+/* Para telas pequenas (celulares) - remove slogan */
+@media (max-width: 768px) {
+    body {
+        background-image: none;
+        background-color: #f8fafc;
+    }
+    
+    .app-container {
+        margin: 0;
+        width: 100%;
+        padding: 0 20px;
+        box-shadow: none;
+        background: #ffffff;
+    }
+    
+    header {
+        width: 100%;
+        margin: 0;
+    }
+}
